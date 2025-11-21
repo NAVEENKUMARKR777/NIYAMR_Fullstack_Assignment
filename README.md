@@ -196,6 +196,12 @@ Health check endpoint.
 - Check file size (max 10MB)
 - Verify CORS is enabled in the backend
 
+## Screenshot of the working UI
+<img width="1920" height="1080" alt="Screenshot 2025-11-21 070325" src="https://github.com/user-attachments/assets/76941896-faea-4524-864e-e008eb0542d2" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-21 070342" src="https://github.com/user-attachments/assets/e1cdad62-f06c-45dc-93cd-3bad8d9496e3" />
+
+
+
 ## License
 
 ISC
